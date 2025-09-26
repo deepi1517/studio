@@ -1,3 +1,9 @@
+import { BloomWeaverClient } from "@/components/bloom-weaver";
+
 export default function Home() {
-  return <></>;
+  return (
+    <main>
+      <BloomWeaverClient />
+    </main>
+  );
 }
